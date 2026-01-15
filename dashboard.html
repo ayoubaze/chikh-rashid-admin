@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لوحة التحكم</title>
+</head>
+<body>
+
+<h2>لوحة التحكم – خطب ودروس الشيخ رشيد</h2>
+
+<h3>إضافة ملف PDF</h3>
+<input type="text" id="title" placeholder="عنوان الخطبة"><br><br>
+<textarea id="description" placeholder="وصف مختصر"></textarea><br><br>
+<input type="file" id="pdfFile" accept="application/pdf"><br><br>
+
+<button onclick="uploadPDF()">نشر</button>
+<p id="status"></p>
+
+<hr>
+
+<h3>الملفات المضافة</h3>
+<table border="1" width="80%">
+  <thead>
+    <tr>
+      <th>العنوان</th>
+      <th>الوصف</th>
+      <th>PDF</th>
+      <th>حذف</th>
+    </tr>
+  </thead>
+  <tbody id="filesTable"></tbody>
+</table>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="upload.js"></script>
+
+</body>
+</html>
